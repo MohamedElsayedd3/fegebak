@@ -1,1 +1,321 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سياسة الخصوصية - FeGebak | Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #818cf8;
+        --emerald: #34d399;
+        --amber: #fbbf24;
+        --sky: #38bdf8;
+      }
 
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+        background: linear-gradient(145deg, #0b1120 0%, #16183a 50%, #090d1a 100%);
+        background-attachment: fixed;
+        color: var(--text);
+        line-height: 1.75;
+        padding: 24px 16px 48px;
+      }
+
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 24px;
+      }
+
+      header h1 {
+        margin: 0 0 6px;
+        font-size: 1.9rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      header p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .lang-toggle {
+        display: inline-flex;
+        gap: 8px;
+        margin-top: 16px;
+        background: rgba(255, 255, 255, 0.06);
+        padding: 5px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+      }
+
+      .lang-toggle button {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 7px 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s ease;
+      }
+
+      .lang-toggle button.active {
+        background: #4f46e5;
+        color: #fff;
+      }
+
+      .card {
+        background: rgba(17, 24, 39, 0.86);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 20px 22px;
+        margin-bottom: 14px;
+        backdrop-filter: blur(14px);
+      }
+
+      .card h2 {
+        margin: 0 0 8px;
+        font-size: 1.05rem;
+        font-weight: 800;
+      }
+
+      .card p,
+      .card li {
+        margin: 0;
+        color: #e2e8f0;
+        font-size: 0.95rem;
+      }
+
+      .card ul {
+        margin: 8px 0 0;
+        padding-inline-start: 20px;
+      }
+
+      .accent { color: var(--accent); }
+      .amber { color: var(--amber); }
+      .emerald { color: var(--emerald); }
+      .sky { color: var(--sky); }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+      }
+
+      .link-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 14px;
+        border-radius: 12px;
+        font-size: 0.88rem;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 id="page-title">سياسة الخصوصية - FeGebak</h1>
+        <p id="page-subtitle">آخر تحديث: ديسمبر 2026</p>
+        <div class="lang-toggle">
+          <button type="button" id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
+          <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </header>
+
+      <!-- Arabic Version -->
+      <main id="content-ar">
+        <section class="card">
+          <h2 class="accent">1. مقدمة</h2>
+          <p>
+            نحن في تطبيق <strong>FeGebak</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك. توضح هذه
+            الصفحة كيفية تعامل التطبيق مع البيانات والخدمات الخارجية مثل إعلانات Google AdMob.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="emerald">2. تخزين البيانات محلياً</h2>
+          <p>
+            جميع البيانات التي تقوم بتسجيلها داخل التطبيق (الأقسام، المنتجات، الأسعار، الكميات،
+            الملاحظات، الصور، وسجل حركة المخزون) تُحفظ <strong>محلياً على جهازك فقط</strong>،
+            ولا يتم إرسالها أو تخزينها على أي خوادم خاصة بنا.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="amber">3. الإعلانات (Google AdMob)</h2>
+          <p>
+            يستخدم تطبيق <strong>FeGebak</strong> خدمة <strong>Google AdMob</strong> لعرض إعلانات
+            تساعد في دعم تطوير التطبيق واستمراره. قد تقوم Google AdMob بجمع واستخدام بعض
+            المعلومات التقنية مثل:
+          </p>
+          <ul>
+            <li>معرّف الإعلانات الخاص بالجهاز (Advertising ID).</li>
+            <li>عنوان IP والموقع التقريبي لأغراض عرض الإعلانات.</li>
+            <li>بيانات الأداء والتشخيص والتفاعل مع الإعلانات.</li>
+          </ul>
+          <p style="margin-top: 10px">
+            يمكنك الاطلاع على سياسة خصوصية Google من هنا:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/privacy
+            </a>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="sky">4. النسخ الاحتياطي والمشاركة</h2>
+          <p>
+            تتم عمليات تصدير أو استعادة النسخة الاحتياطية أو ملف Excel (CSV) بمبادرة منك أنت فقط،
+            وتُحفظ أو تُشارك عبر التطبيقات والوسائل التي تختارها على جهازك.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="accent">5. التحديثات على سياسة الخصوصية</h2>
+          <p>
+            قد نقوم بتحديث سياسة الخصوصية هذه عند الحاجة، وسيتم نشر آخر نسخة منها على هذه الصفحة
+            وداخل إعدادات التطبيق.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="emerald">6. التواصل معنا</h2>
+          <p>لأي استفسار أو ملاحظة بخصوص سياسة الخصوصية، يمكنك التواصل معنا عبر:</p>
+          <div class="links">
+            <a class="link-btn" href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">قناة واتساب</a>
+            <a class="link-btn" href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">قناة تيليجرام</a>
+            <a class="link-btn" href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">الموقع الإلكتروني</a>
+          </div>
+        </section>
+      </main>
+
+      <!-- English Version -->
+      <main id="content-en" class="hidden" dir="ltr">
+        <section class="card">
+          <h2 class="accent">1. Introduction</h2>
+          <p>
+            At <strong>FeGebak</strong>, we respect your privacy and are committed to protecting
+            your information. This policy explains how the app handles your data and third-party
+            services such as Google AdMob.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="emerald">2. Local Data Storage</h2>
+          <p>
+            All data you enter in the app (categories, products, prices, quantities, notes, images,
+            and stock history logs) is stored <strong>locally on your device only</strong>. We do
+            not collect, transmit, or store your inventory data on any external servers.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="amber">3. Advertising (Google AdMob)</h2>
+          <p>
+            <strong>FeGebak</strong> uses <strong>Google AdMob</strong> to display ads that support
+            the continued development of the app. Google AdMob may collect and process certain
+            technical information, including:
+          </p>
+          <ul>
+            <li>Device advertising identifier (Advertising ID).</li>
+            <li>IP address and approximate location for ad delivery.</li>
+            <li>App diagnostics, performance, and ad interaction data.</li>
+          </ul>
+          <p style="margin-top: 10px">
+            For more details, please review Google’s Privacy Policy:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/privacy
+            </a>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="sky">4. Backups &amp; Sharing</h2>
+          <p>
+            Exporting or restoring backups and Excel (CSV) files is performed strictly at your
+            request. Files are saved or shared only through the apps you choose on your device.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="accent">5. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time. The latest version will always be
+            available on this page and inside the app’s Settings screen.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="emerald">6. Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy, you can reach us here:</p>
+          <div class="links">
+            <a class="link-btn" href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a>
+            <a class="link-btn" href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">Telegram Channel</a>
+            <a class="link-btn" href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">Website</a>
+          </div>
+        </section>
+      </main>
+
+      <footer>© 2026 FeGebak</footer>
+    </div>
+
+    <script>
+      function setLang(lang) {
+        var isAr = lang === 'ar';
+        document.documentElement.lang = isAr ? 'ar' : 'en';
+        document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+        document.getElementById('content-ar').classList.toggle('hidden', !isAr);
+        document.getElementById('content-en').classList.toggle('hidden', isAr);
+        document.getElementById('btn-ar').classList.toggle('active', isAr);
+        document.getElementById('btn-en').classList.toggle('active', !isAr);
+        document.getElementById('page-title').textContent = isAr
+          ? 'سياسة الخصوصية - FeGebak'
+          : 'Privacy Policy - FeGebak';
+        document.getElementById('page-subtitle').textContent = isAr
+          ? 'آخر تحديث: ديسمبر 2026'
+          : 'Last updated: December 2026';
+      }
+    </script>
+  </body>
+</html>
